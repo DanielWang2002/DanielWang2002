@@ -1,13 +1,15 @@
 Hi, I'm Daniel Wang
 --
-#### A student developer from Taiwan 🇹🇼
-Currently studying National Chung Hsing University Department of Management Information Systems. (NCHU MIS)
+#### NCHU MIS · Taiwan 🇹🇼
+I graduated from the Department of Management Information Systems at National Chung Hsing University.
 
-**Skills** (Ordered by English names)
+I work with machine learning, computer vision, web development, automation and IoT.
+
+**Skills**
 --
-### Language
+### Languages
 
-[![My Skills](https://skillicons.dev/icons?i=bash,cpp,css,go,html,java,js,python&perline=5&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=bash,cpp,css,go,html,java,js,python,ts&perline=5&theme=light)](https://skillicons.dev)
 
 ### Frameworks & Libraries
 
@@ -31,15 +33,15 @@ Currently studying National Chung Hsing University Department of Management Info
         <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Instagram.svg" alt="Instagram" width="40" height="40">
     </a>
     <a href="https://www.linkedin.com/in/DanielWang2002/">
-        <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" alt="Instagram" width="40" height="40">
+        <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" alt="LinkedIn" width="40" height="40">
     </a>
 </div>
 
 **GitHub Insights**
 --
-[![Profile Details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DanielWang2002&theme=tokyonight)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DanielWang2002&theme=tokyonight)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 
-[![GitHub Stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=DanielWang2002&theme=tokyonight)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![GitHub Stats](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DanielWang2002&theme=tokyonight&utcOffset=+8)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![GitHub Stats](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DanielWang2002&theme=tokyonight)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![GitHub Stats](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DanielWang2002&theme=tokyonight)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DanielWang2002&theme=tokyonight)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DanielWang2002&theme=tokyonight&utcOffset=+8)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DanielWang2002&theme=tokyonight)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DanielWang2002&theme=tokyonight)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
